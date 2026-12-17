@@ -89,27 +89,37 @@
 //     </>
 //   );
 // }
-import { useState } from "react";
+// import { useState } from "react";
 
-function MyButton({ onClick }) {
-  return <button onClick={onClick}>Click</button>;
-}
+// function MyButton({ onClick }) {
+//   return <button onClick={onClick}>Click</button>;
+// }
+
+// export default function App() {
+//   const [counter, setCounter] = useState(10);
+
+//   function handleClick() {
+//     setCounter(prev => prev + 1);
+//   }
+//   return (
+//     <>
+//       <h1>Hello React</h1>
+//       <h2>Counter: {counter}</h2>
+
+//       <MyButton onClick={handleClick} />
+//       <MyButton onClick={handleClick} />
+//       <MyButton onClick={handleClick} />
+//       <MyButton onClick={handleClick} />
+//     </>
+//   );
+// }
+
+import Products from "./components/Products";
 
 export default function App() {
-  const [counter, setCounter] = useState(10);
-
-  function handleClick() {
-    setCounter(prev => prev + 1);
-  }
   return (
     <>
-      <h1>Hello React</h1>
-      <h2>Counter: {counter}</h2>
-
-      <MyButton onClick={handleClick} />
-      <MyButton onClick={handleClick} />
-      <MyButton onClick={handleClick} />
-      <MyButton onClick={handleClick} />
+      <Products />
     </>
   );
 }
